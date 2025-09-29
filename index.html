@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Как я провел лето</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+            justify-content: center;
+        }
+        
+        nav ul li {
+            margin: 0 15px;
+        }
+        
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            padding: 5px 10px;
+            border-radius: 4px;
+            transition: background-color 0.3s;
+        }
+        
+        nav ul li a:hover {
+            background-color: rgba(255,255,255,0.1);
+        }
+        
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                        url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+        
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        section {
+            padding: 60px 0;
+        }
+        
+        section h2 {
+            text-align: center;
+            margin-bottom: 40px;
+            color: #2c3e50;
+            font-size: 2.2rem;
+        }
+        
+        .section-content {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 30px;
+        }
+        
+        .card {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            padding: 25px;
+            flex: 1 1 300px;
+            transition: transform 0.3s;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .card h3 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+        }
+        
+        .rating {
+            display: inline-block;
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+        
+        .positive {
+            background-color: #d4edda;
+            color: #155724;
+        }
+        
+        .negative {
+            background-color: #f8d7da;
+            color: #721c24;
+        }
+        
+        .mixed {
+            background-color: #fff3cd;
+            color: #856404;
+        }
+        
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+        
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            nav ul li {
+                margin: 5px 0;
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <ul>
+                    <li><a href="#trips">Поездки</a></li>
+                    <li><a href="#movies">Фильмы</a></li>
+                    <li><a href="#books">Книги</a></li>
+                    <li><a href="#activities">Активности</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <section class="hero">
+        <div class="container">
+            <h1>Как я провел лето</h1>
+            <p>Впечатления, открытия и приключения за три месяца отдыха</p>
+        </div>
+    </section>
+    
+    <section id="trips">
+        <div class="container">
+            <h2>Поездки</h2>
+            <div class="section-content">
+                <div class="card">
+                    <h3>Отдых на море</h3>
+                    <p>Провел две недели на Черном море. Жаркая погода, теплая вода и красивые закаты.</p>
+                    <span class="rating positive">Понравилось</span>
+                </div>
+                <div class="card">
+                    <h3>Поход в горы</h3>
+                    <p>Трехдневный поход с друзьями по Карпатам. Сложный маршрут, но невероятные виды.</p>
+                    <span class="rating positive">Понравилось</span>
+                </div>
+                <div class="card">
+                    <h3>Визит к родственникам</h3>
+                    <p>Поездка в другой город к бабушке. Много домашней еды, но скучновато.</p>
+                    <span class="rating mixed">Так себе</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="movies">
+        <div class="container">
+            <h2>Фильмы</h2>
+            <div class="section-content">
+                <div class="card">
+                    <h3>Оппенгеймер</h3>
+                    <p>Мощная драма о создателе атомной бомбы. Отличная актерская игра и режиссура.</p>
+                    <span class="rating positive">Понравилось</span>
+                </div>
+                <div class="card">
+                    <h3>Барби</h3>
+                    <p>Неожиданно глубокая комедия с социальным подтекстом. Яркая и забавная.</p>
+                    <span class="rating positive">Понравилось</span>
+                </div>
+                <div class="card">
+                    <h3>Последнее путешествие Деметра</h3>
+                    <p>Хоррор про Дракулу. Неплохая атмосфера, но сюжет predictable.</p>
+                    <span class="rating mixed">Так себе</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="books">
+        <div class="container">
+            <h2>Книги</h2>
+            <div class="section-content">
+                <div class="card">
+                    <h3>1984 - Джордж Оруэлл</h3>
+                    <p>Перечитал классику. По-прежнему актуально и пугающе.</p>
+                    <span class="rating positive">Понравилось</span>
+                </div>
+                <div class="card">
+                    <h3>Три товарища - Эрих Мария Ремарк</h3>
+                    <p>Трогательная история о дружбе и любви. Сильное эмоциональное воздействие.</p>
+                    <span class="rating positive">Понравилось</span>
+                </div>
+                <div class="card">
+                    <h3>Колесо времени - Роберт Джордан</h3>
+                    <p>Начал эпическую фэнтези-сагу. Интересный мир, но слишком затянуто.</p>
+                    <span class="rating mixed">Так себе</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="activities">
+        <div class="container">
+            <h2>Активности</h2>
+            <div class="section-content">
+                <div class="card">
+                    <h3>Изучение программирования</h3>
+                    <p>Прошел онлайн-курс по веб-разработке. Теперь могу создавать сайты!</p>
+                    <span class="rating positive">Понравилось</span>
+                </div>
+                <div class="card">
+                    <h3>Велосипедные прогулки</h3>
+                    <p>Катался почти каждый вечер. Отличный способ поддерживать форму.</p>
+                    <span class="rating positive">Понравилось</span>
+                </div>
+                <div class="card">
+                    <h3>Ремонт в комнате</h3>
+                    <p>Пришлось делать по настоянию родителей. Скучно, но результат порадовал.</p>
+                    <span class="rating mixed">Так себе</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <footer>
+        <div class="container">
+            <p>© 2023 Мое лето. Все права защищены.</p>
+        </div>
+    </footer>
+</body>
+</html>
